@@ -5,3 +5,4 @@
 |---|---|---| 
 | ( | Kaarisulku | Bracket |
 | [ | Hakasulku |
+| { | |
