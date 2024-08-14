@@ -4,5 +4,5 @@
 | symboli | suomi | englanti |
 |---|---|---| 
 | ( | Kaarisulku | Bracket |
-| [ | Hakasulku |
-| { | |
+| [ | Hakasulku | Square bracket |
+| { | Aaltosulku | Curly bracket |
