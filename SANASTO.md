@@ -2,7 +2,6 @@
 
 
 | symboli | suomi | englanti |
-
-|---|---|---| | ( | Kaarisulku | Bracket |
-| | |
-| | |
+|---|---|---| 
+| ( | Kaarisulku | Bracket |
+| [ | Hakasulku |
