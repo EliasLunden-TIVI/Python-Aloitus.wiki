@@ -1,4 +1,4 @@
-# Welcome to the Python-Aloitus wiki!
+## Welcome to the Python-Aloitus wiki! ##
 
 Welcome home stranger.
 
