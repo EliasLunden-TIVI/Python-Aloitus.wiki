@@ -1,5 +1,5 @@
-|Suomi|Englanti|
+| Symboli | Suomi | Englanti |
 
-|---|---|
+|---|---|---|
 
-|Kaarisulku|Bracket|
+| ( | Kaarisulku | Bracket |
