@@ -2,4 +2,4 @@
 
 |---|---|
 
-| Kaarisulku | Bracket |
+|Kaarisulku|Bracket|
