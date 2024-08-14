@@ -1,0 +1,4 @@
+|Suomi|Englanti|
+
+|---|---|
+| ( | Kaarisulku | Bracket |
