@@ -1,7 +1,7 @@
 # IT‐Alan sanasto Suomi‐Englanti
 
 
-| Symboli | Suomi | Englanti |
+| symboli | suomi | englanti |
 
 |---|---|---| | ( | Kaarisulku | Bracket |
 | | |
